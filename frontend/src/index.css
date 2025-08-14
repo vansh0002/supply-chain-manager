@@ -1,0 +1,6 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+/* New theme colors */
+:root { --brand:#0ea5e9; --brand-2:#f59e0b; }
+.btn{background:var(--brand); color:white; border-radius:10px; padding:.6rem 1rem}
